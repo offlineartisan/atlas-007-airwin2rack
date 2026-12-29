@@ -1,10 +1,16 @@
 # atlas-007-airwin2rack
 
-Airwindows Consolidated — hundreds of Airwindows FX in one plugin
+**Desk and tape** · Add console and tape color to a mix.
+
+![Atlas 007 Desk and tape CLAP editor with Console, Flux, Smooth and Iron controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [baconpaul/airwin2rack](https://github.com/baconpaul/airwin2rack) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Airwindows Consolidated — hundreds of Airwindows FX in one plugin
 
 ## Download (Linux & macOS CLAP)
 
